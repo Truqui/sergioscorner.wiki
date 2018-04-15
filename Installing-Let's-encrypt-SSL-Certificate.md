@@ -35,4 +35,4 @@ Install letsencypt certificates in Webfaction is more difficult than an usual se
     ```
 7. Download the new certificates and add its using Webfaction Control Panel. Follow [this instructions](https://docs.webfaction.com/user-guide/websites.html#add-a-certificate). You have to wait some minutes.
 
-8 Create a redirect from HTTP to HTTPS. Follow [this instructions](https://docs.webfaction.com/software/static.html#static-redirecting-from-http-to-https). You have to wait some minutes again.
+8. Create a redirect from HTTP to HTTPS. Follow [this instructions](https://docs.webfaction.com/software/static.html#static-redirecting-from-http-to-https). You have to wait some minutes again.
